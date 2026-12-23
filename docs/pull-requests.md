@@ -30,3 +30,8 @@ Respect: Respect clients, users, and colleagues.
 Teamwork: Work together and share knowledge with others.
 Discipline: Follow professional rules, deadlines, and standards.
 Confidentiality: Keep private information safe.
+9. Professional Competence
+Software engineers should have the necessary knowledge and skills to perform their jobs effectively. They should continuously improve their technical skills, learn new technologies, and avoid accepting tasks beyond their abilities without proper preparation.
+
+10. Conflict of Interest
+Software engineers should avoid situations where their personal interests interfere with their professional responsibilities. They should make decisions based on the best interests of their clients, employers, and users.
