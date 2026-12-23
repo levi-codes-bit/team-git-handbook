@@ -10,6 +10,9 @@ Accreditation is useful because it can give students, employers, and professiona
 
 Software professionalism and accreditation therefore support high-quality and responsible software engineering. Professionals need both technical knowledge and good professional behavior, while accreditation helps ensure that educational programs provide a strong foundation for entering the field.
 
+
 ## Example
 
 A software engineer developing a hospital information system must not only write correct code. They should also protect patient information, test the system carefully, communicate problems honestly, and consider safety because mistakes could affect real people.
+Example 2: Accreditation
+A university offers a Software Engineering degree. An accreditation organization evaluates its curriculum, teaching quality, facilities, and learning outcomes. If the program meets the required standards, it receives accreditation. This helps students and employers trust the quality of the education.
