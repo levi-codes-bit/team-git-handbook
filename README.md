@@ -1,6 +1,15 @@
-HEAD
-Team Members: Mintesnot Tsegaye(contributor)
 
-Team Members: michael fasika(contributor)
 
- d70fba02b5f38dd6d8b6edf2eb80e31b41e927f4
+# Team Members:
+
+Mintesinot Simion(contributor)
+
+Michael Fasika(contributor)
+
+Minase Tessema (Contributor)
+
+Mikiyas Girma(maintainer)
+
+Michael Fasika(contributor)
+
+Mintesnot Tsegaye(contributor)
