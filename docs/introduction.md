@@ -24,4 +24,10 @@ The growth of the internet, web applications, and distributed systems changed so
 6. Contemporary Software Engineering (2010s–Present)
 
 Modern software engineering focuses on cloud computing, mobile applications, artificial intelligence, cybersecurity, and large-scale distributed systems. DevOps practices support continuous integration and continuous delivery (CI/CD), helping development and operations teams work together. Artificial intelligence and automation are also increasingly used to improve software development.
+Additional Developments
+1. Waterfall Model: Introduced a step-by-step software development approach.
+2. CASE Tools: Automated software design, coding, and testing.
+3. Open Source: Encouraged collaborative software development.
+4. Agile: Promoted flexibility and continuous customer feedback.
+5. DevOps: Improved collaboration between development and operations teams.
 The evolution of software engineering shows the transformation from informal programming practices into a systematic engineering discipline. Its main goal has remained to develop reliable, efficient, maintainable, and high-quality software that satisfies users' needs.
