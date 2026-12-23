@@ -1,3 +1,7 @@
-# Team Members: Mintesinot Simion(contributor)
+# Team Members:
 
-Team Members: michael fasika(contributor)
+Mintesinot Simion(contributor)
+michael fasika(contributor)
+Minase Tessema (Contributor)
+Mikiyas Girma(maintainer)
+Michael Fasika(contributor)
