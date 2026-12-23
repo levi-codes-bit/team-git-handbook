@@ -16,3 +16,5 @@ Software professionalism and accreditation therefore support high-quality and re
 A software engineer developing a hospital information system must not only write correct code. They should also protect patient information, test the system carefully, communicate problems honestly, and consider safety because mistakes could affect real people.
 Example 2: Accreditation
 A university offers a Software Engineering degree. An accreditation organization evaluates its curriculum, teaching quality, facilities, and learning outcomes. If the program meets the required standards, it receives accreditation. This helps students and employers trust the quality of the education.
+
+This is generally what are major introduction about software professionalism and accreditation.
