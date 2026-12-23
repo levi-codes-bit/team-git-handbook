@@ -22,3 +22,11 @@ Software engineers should consider the environmental impact of technology. They 
 
 8. Artificial Intelligence (AI) Ethics
 Modern software engineers also have responsibilities when developing AI systems. They should ensure that AI systems are fair, transparent, secure, and do not cause unnecessary harm to people.
+Qualities of a Good Software Engineer
+
+Honesty: Always tell the truth and avoid cheating.
+Responsibility: Accept responsibility for their work and mistakes.
+Respect: Respect clients, users, and colleagues.
+Teamwork: Work together and share knowledge with others.
+Discipline: Follow professional rules, deadlines, and standards.
+Confidentiality: Keep private information safe.
